@@ -1,0 +1,5 @@
+requests
+httpx
+ipython
+google-auth
+json-stream
